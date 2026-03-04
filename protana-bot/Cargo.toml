@@ -1,0 +1,8 @@
+[package]
+name = "protana-bot"
+version = "0.1.0"
+edition = "2024"
+description = "A Robust, General Purpose Discord Bot with Performance and Security."
+license-file = "../LICENSE"
+
+[dependencies]

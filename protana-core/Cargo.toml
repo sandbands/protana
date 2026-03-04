@@ -1,0 +1,8 @@
+[package]
+name = "protana-core"
+version = "0.1.0"
+edition = "2024"
+description = "Core Functionality for the Protana Project."
+license-file = "../LICENSE"
+
+[dependencies]

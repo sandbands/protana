@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = [
+	"protana-bot",
+	"protana-commands",
+	"protana-core",
+	"protana-script"
+]
+
+

@@ -1,0 +1,8 @@
+[package]
+name = "protana-commands"
+version = "0.1.0"
+edition = "2024"
+description = "Commands for the Protana Bot."
+license-file = "../LICENSE"
+
+[dependencies]

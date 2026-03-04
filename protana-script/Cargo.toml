@@ -1,0 +1,8 @@
+[package]
+name = "protana-script"
+version = "0.1.0"
+edition = "2024"
+description = "A Scripting Language made for the Protana Discord Bot to offer convenience."
+license-file = "../LICENSE"
+
+[dependencies]
